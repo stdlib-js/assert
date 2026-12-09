@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-12-09)
 
 <section class="features">
 
@@ -64,6 +64,7 @@ A total of 12 issues were closed in this release:
 
 <details>
 
+-   [`d129a45`](https://github.com/stdlib-js/stdlib/commit/d129a45fa257bba58b44749f99b2ddd41ad0ee27) - **docs:** fix package path [(#17081)](https://github.com/stdlib-js/stdlib/pull/17081) _(by Philipp Burckhardt)_
 -   [`0b96845`](https://github.com/stdlib-js/stdlib/commit/0b96845d12440c242a839c29206c056892a3500f) - **chore:** fix JavaScript lint errors [(#16841)](https://github.com/stdlib-js/stdlib/pull/16841) _(by UJJWAL RAJ, Athan Reines)_
 -   [`2da1434`](https://github.com/stdlib-js/stdlib/commit/2da143418ec24d8154f5dd58974647b78528aea6) - **style:** resolve lint errors [(#16183)](https://github.com/stdlib-js/stdlib/pull/16183) _(by Kratos, Athan Reines)_
 -   [`aab3c9f`](https://github.com/stdlib-js/stdlib/commit/aab3c9f3270365ef2d295a28225a20c594c190b7) - **chore:** fix JavaScript lint errors [(#16742)](https://github.com/stdlib-js/stdlib/pull/16742) _(by Shresth Singh, Athan Reines)_
