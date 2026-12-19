@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-10)
+## Unreleased (2026-12-19)
 
 <section class="features">
 
@@ -40,6 +40,7 @@
 
 ### Bug Fixes
 
+-   [`9844756`](https://github.com/stdlib-js/stdlib/commit/9844756d5e8572d28ff2adc62f1afd34b55715aa) - resolve example lint errors [(#17651)](https://github.com/stdlib-js/stdlib/pull/17651)
 -   [`372697e`](https://github.com/stdlib-js/stdlib/commit/372697e808d16695860fe164faa3c468998bfb13) - accept uppercase schemes [(#16544)](https://github.com/stdlib-js/stdlib/pull/16544)
 -   [`ebec084`](https://github.com/stdlib-js/stdlib/commit/ebec0844648d51499375251f2da71a7016528245) - clamp only the upper bound and clean-up [(#16108)](https://github.com/stdlib-js/stdlib/pull/16108)
 
@@ -51,9 +52,9 @@
 
 ### Closed Issues
 
-A total of 12 issues were closed in this release:
+A total of 13 issues were closed in this release:
 
-[#12651](https://github.com/stdlib-js/stdlib/issues/12651), [#12722](https://github.com/stdlib-js/stdlib/issues/12722), [#13096](https://github.com/stdlib-js/stdlib/issues/13096), [#13173](https://github.com/stdlib-js/stdlib/issues/13173), [#13763](https://github.com/stdlib-js/stdlib/issues/13763), [#15359](https://github.com/stdlib-js/stdlib/issues/15359), [#16126](https://github.com/stdlib-js/stdlib/issues/16126), [#16182](https://github.com/stdlib-js/stdlib/issues/16182), [#16332](https://github.com/stdlib-js/stdlib/issues/16332), [#16586](https://github.com/stdlib-js/stdlib/issues/16586), [#16609](https://github.com/stdlib-js/stdlib/issues/16609), [#16737](https://github.com/stdlib-js/stdlib/issues/16737)
+[#12651](https://github.com/stdlib-js/stdlib/issues/12651), [#12722](https://github.com/stdlib-js/stdlib/issues/12722), [#13096](https://github.com/stdlib-js/stdlib/issues/13096), [#13173](https://github.com/stdlib-js/stdlib/issues/13173), [#13763](https://github.com/stdlib-js/stdlib/issues/13763), [#15359](https://github.com/stdlib-js/stdlib/issues/15359), [#16126](https://github.com/stdlib-js/stdlib/issues/16126), [#16182](https://github.com/stdlib-js/stdlib/issues/16182), [#16332](https://github.com/stdlib-js/stdlib/issues/16332), [#16586](https://github.com/stdlib-js/stdlib/issues/16586), [#16609](https://github.com/stdlib-js/stdlib/issues/16609), [#16737](https://github.com/stdlib-js/stdlib/issues/16737), [#17650](https://github.com/stdlib-js/stdlib/issues/17650)
 
 </section>
 
@@ -65,6 +66,7 @@ A total of 12 issues were closed in this release:
 
 <details>
 
+-   [`9844756`](https://github.com/stdlib-js/stdlib/commit/9844756d5e8572d28ff2adc62f1afd34b55715aa) - **fix:** resolve example lint errors [(#17651)](https://github.com/stdlib-js/stdlib/pull/17651) _(by Dhruv Sengar, Athan Reines)_
 -   [`2a2faa3`](https://github.com/stdlib-js/stdlib/commit/2a2faa33a1436d979feefef51d82d8cdbeccb40b) - **feat:** add `assert/has-wasm-simd-support` [(#17268)](https://github.com/stdlib-js/stdlib/pull/17268) _(by Chanho Lee, Athan Reines)_
 -   [`b57d270`](https://github.com/stdlib-js/stdlib/commit/b57d2708f7d60574a5269ab2e994f77f7c5baa21) - **docs:** update namespace table of contents [(#17287)](https://github.com/stdlib-js/stdlib/pull/17287) _(by stdlib-bot)_
 -   [`d129a45`](https://github.com/stdlib-js/stdlib/commit/d129a45fa257bba58b44749f99b2ddd41ad0ee27) - **docs:** fix package path [(#17081)](https://github.com/stdlib-js/stdlib/pull/17081) _(by Philipp Burckhardt)_
@@ -141,13 +143,14 @@ A total of 12 issues were closed in this release:
 
 ### Contributors
 
-A total of 20 people contributed to this release. Thank you to the following contributors:
+A total of 21 people contributed to this release. Thank you to the following contributors:
 
 -   AKULA MANOJ
 -   Abdul Kaium
 -   Akanksha Kumari
 -   Athan Reines
 -   Chanho Lee
+-   Dhruv Sengar
 -   Divit Jain
 -   Hayabusa
 -   Kratos
