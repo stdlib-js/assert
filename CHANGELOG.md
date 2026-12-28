@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-19)
+## Unreleased (2026-12-28)
 
 <section class="features">
 
@@ -66,6 +66,7 @@ A total of 13 issues were closed in this release:
 
 <details>
 
+-   [`52d8d58`](https://github.com/stdlib-js/stdlib/commit/52d8d585c2077800b9cb91008f3a7e6cf5afdb0b) - **docs:** update related packages sections [(#17886)](https://github.com/stdlib-js/stdlib/pull/17886) _(by stdlib-bot)_
 -   [`9844756`](https://github.com/stdlib-js/stdlib/commit/9844756d5e8572d28ff2adc62f1afd34b55715aa) - **fix:** resolve example lint errors [(#17651)](https://github.com/stdlib-js/stdlib/pull/17651) _(by Dhruv Sengar, Athan Reines)_
 -   [`2a2faa3`](https://github.com/stdlib-js/stdlib/commit/2a2faa33a1436d979feefef51d82d8cdbeccb40b) - **feat:** add `assert/has-wasm-simd-support` [(#17268)](https://github.com/stdlib-js/stdlib/pull/17268) _(by Chanho Lee, Athan Reines)_
 -   [`b57d270`](https://github.com/stdlib-js/stdlib/commit/b57d2708f7d60574a5269ab2e994f77f7c5baa21) - **docs:** update namespace table of contents [(#17287)](https://github.com/stdlib-js/stdlib/pull/17287) _(by stdlib-bot)_
