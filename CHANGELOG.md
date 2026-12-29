@@ -66,6 +66,7 @@ A total of 13 issues were closed in this release:
 
 <details>
 
+-   [`f3c58da`](https://github.com/stdlib-js/stdlib/commit/f3c58dac2e169f31ec9c66c28621bb972fd42805) - **docs:** fix incorrect outputs and broken examples [(#17827)](https://github.com/stdlib-js/stdlib/pull/17827) _(by Abhay Siri A M)_
 -   [`0d41b99`](https://github.com/stdlib-js/stdlib/commit/0d41b9947ffca5918c445b33cc7857d491f63f31) - **bench:** split float32 and float64 ndarray assertion benchmarks by result [(#17977)](https://github.com/stdlib-js/stdlib/pull/17977) _(by harshitazzz)_
 -   [`52d8d58`](https://github.com/stdlib-js/stdlib/commit/52d8d585c2077800b9cb91008f3a7e6cf5afdb0b) - **docs:** update related packages sections [(#17886)](https://github.com/stdlib-js/stdlib/pull/17886) _(by stdlib-bot)_
 -   [`9844756`](https://github.com/stdlib-js/stdlib/commit/9844756d5e8572d28ff2adc62f1afd34b55715aa) - **fix:** resolve example lint errors [(#17651)](https://github.com/stdlib-js/stdlib/pull/17651) _(by Dhruv Sengar, Athan Reines)_
@@ -145,10 +146,11 @@ A total of 13 issues were closed in this release:
 
 ### Contributors
 
-A total of 22 people contributed to this release. Thank you to the following contributors:
+A total of 23 people contributed to this release. Thank you to the following contributors:
 
 -   AKULA MANOJ
 -   Abdul Kaium
+-   Abhay Siri A M
 -   Akanksha Kumari
 -   Athan Reines
 -   Chanho Lee
